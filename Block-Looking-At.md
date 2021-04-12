@@ -4,6 +4,6 @@ Type ID: `toomanyorigins:block_looking_at`
 
 Fields:
 
-`reach`, double, default value = 5.0: The maximum distance the player is able to reach out for the block.
+`reach`, double, default value = 5.0: *The maximum distance the player is able to reach out for the block.*
 
 `block_condition`, [Block Condition](https://origins.readthedocs.io/en/latest/block_conditions/): *The block condition which is applied to the block the player is looking at.*
