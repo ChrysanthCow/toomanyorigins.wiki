@@ -4,14 +4,14 @@ Type ID: `toomanyorigins:rocket_jump`
 
 **Fields:**
 
-`cooldown`, int: The number of ticks the player has to wait between uses of this power.
+`cooldown`, int: *The number of ticks the player has to wait between uses of this power.*
 
-`damage_source`, [Damage Source](https://origins.readthedocs.io/en/latest/data_types/damage_source/#damage-source): The damage source to be used. Controls e.g. the death message, invulnerabilities (e.g. towards fire), or whether armor is taken into account.
+`damage_source`, [Damage Source](https://origins.readthedocs.io/en/latest/data_types/damage_source/#damage-source): *The damage source to be used. Controls e.g. the death message, invulnerabilities (e.g. towards fire), or whether armor is taken into account.*
 
-`damage_amount`, float, default = 3.0: The amount to damage the player upon using this ability.
+`damage_amount`, float, default = 3.0: *The amount to damage the player upon using this ability.*
 
-`speed`, double, default 1.0: A multiplicand to speed applied in each direction.
+`speed`, double, default 1.0: *A multiplicand to speed applied in each direction.*
 
-`hud_render`, [Hud Render](https://origins.readthedocs.io/en/latest/data_types/hud_render/): Specifies how and if a cooldown bar is rendered.
+`hud_render`, [Hud Render](https://origins.readthedocs.io/en/latest/data_types/hud_render/): *Specifies how and if a cooldown bar is rendered.*
 
-`key`, [Key](https://origins.readthedocs.io/en/latest/data_types/key/), default = "primary": Which active key this power should respond to.
+`key`, [Key](https://origins.readthedocs.io/en/latest/data_types/key/), default = "primary": *Which active key this power should respond to.*
