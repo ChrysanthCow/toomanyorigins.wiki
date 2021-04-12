@@ -4,4 +4,4 @@ Type ID: `toomanyorigins:unenchanted_soul_speed`
 
 **Fields:**
 
-`modifier`, int: The level of Soul Speed the player gains.
+`modifier`, int: *The level of Soul Speed the player gains.*
