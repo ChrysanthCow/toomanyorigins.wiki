@@ -4,4 +4,4 @@ Type ID: `toomanyorigins:extra_soul_speed`
 
 **Fields:**
 
-`modifier`, int: How many extra levels of soul speed the player gains.
+`modifier`, int: *How many extra levels of soul speed the player gains.*
