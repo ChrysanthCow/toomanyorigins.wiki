@@ -8,9 +8,11 @@ Type ID: `toomanyorigins:rocket_jump`
 
 `damage_source`, [Damage Source](https://origins.readthedocs.io/en/latest/data_types/damage_source/#damage-source): *The damage source to be used. Controls e.g. the death message, invulnerabilities (e.g. towards fire), or whether armor is taken into account.*
 
-`damage_amount`, float, default = 3.0: *The amount to damage the player upon using this ability.*
+`damage_amount`, float, default = 3.0: *The amount of damage dealt to the player upon using this ability.*
 
-`speed`, double, default 1.0: *A multiplicand to speed applied in each direction.*
+`speed`, double, default = 1.0: *A multiplicand to speed applied in each direction.*
+
+`should_use_charged`, boolean, default = false: *Whether the Charged status effect should affect this ability.*
 
 `hud_render`, [Hud Render](https://origins.readthedocs.io/en/latest/data_types/hud_render/): *Specifies how and if a cooldown bar is rendered.*
 
