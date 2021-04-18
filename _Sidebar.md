@@ -1,4 +1,6 @@
 [Home](https://github.com/MerchantPug/toomanyorigins/wiki)
+
+[Unexplained Details](https://github.com/MerchantPug/toomanyorigins/wiki/Unexplained-Details)
 ***
 **Lists**
 
