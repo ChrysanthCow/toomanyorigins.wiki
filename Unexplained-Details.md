@@ -2,6 +2,7 @@
 
 ### Powers
 **Black Thumb** - Makes any crops a player with this power places unable to be fertilised by bone meal.
+
 **Conductor** - Gives the Charged status effect to any player with this power upon being stuck by lightning,
 
 ### Status Effects
