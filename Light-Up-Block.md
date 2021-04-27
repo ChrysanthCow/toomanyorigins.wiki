@@ -6,7 +6,7 @@ Type ID: `toomanyorigins:light_up_block`
 
 `cooldown`, int: *The number of ticks the player has to wait between uses of this power.*
 
-`burn_time`, int, default = 600: *The amount of burn time added to furnaces when using this ability.*
+`burn_time`, int, default = 1600: *The amount of burn time furnaces are set to when using this ability.*
 
 `particle`, string, default = minecraft:basic_flame_particle: *ID of the particle type to use.*
 
