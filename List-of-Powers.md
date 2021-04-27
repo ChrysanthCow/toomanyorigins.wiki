@@ -7,6 +7,7 @@ These are the powers (and their IDs) currently implemented:
 * **Solidity:** `toomanyorigins:no_knockback`
 * **Overheat:** `toomanyorigins:overheat`
 * **Scorched Structure:** `toomanyorigins:scorched_structure`
+* *Hidden*: `toomanyorigins:smiteable
 * **Sneaking Steps:** `toomanyorigins:sneaking_steps`
 * **Undead Resistance:** `toomanyorigins:undead_resistance`
 * **Weak Point:** `toomanyorigins:weak_point`
