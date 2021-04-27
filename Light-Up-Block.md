@@ -8,7 +8,7 @@ Type ID: `toomanyorigins:light_up_block`
 
 `burn_time`, int, default = 1600: *The amount of burn time furnaces are set to when using this ability.*
 
-`particle`, string, default = minecraft:basic_flame_particle: *ID of the particle type to use.*
+`particle`, string, default = minecraft:flame: *ID of the particle type to use.*
 
 `particle_count`, int, default = 15: *The amount of particles to spawn when using this ability.*
 
