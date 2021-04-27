@@ -10,4 +10,4 @@
 **Smiteable** - Entities with this group take 60% of extra Smite damage when harmed with a tool with the Smite enchantment.
 
 ### Hidden
-**Unholy** (Hidden Ability on Withered) - Changes player's entity group to Smiteable.
+(Hidden Ability on Withered) - Changes player's entity group to Smiteable.
