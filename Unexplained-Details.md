@@ -9,7 +9,7 @@
 **Charged** - Powers up a single use of the Rocket Jump ability.
 
 ### Entity Groups
-**Smiteable** - Entities with this group take 60% of extra Smite damage when harmed with a tool with the Smite enchantment.
+**Smiteable** - Entities with this group take 60% of extra Smite damage when harmed with a tool with the Smite enchantment. `level * 2.5 * 0.6`
 
 ### Hidden
 (Hidden Ability on Withered) - Changes player's entity group to Smiteable.
