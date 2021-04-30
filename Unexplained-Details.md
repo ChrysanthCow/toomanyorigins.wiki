@@ -1,7 +1,7 @@
 ## This page is for explaining details that may not be obvious as to what they do at first.
 
 ### Powers
-**Conductor** - Gives the Charged status effect to any player with this power upon being stuck by lightning.
+**Conductor** - Gives the Charged status effect to any player with this power upon being struck by lightning.
 
 **Weak Point** - Any player with this power takes 20% more projectile damage.
 
