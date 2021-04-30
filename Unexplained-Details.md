@@ -3,7 +3,7 @@
 ### Powers
 **Conductor** - Gives the Charged status effect to any player with this power upon being stuck by lightning.
 
-**Weak Point** - Any player with this power takes 25% more projectile damage.
+**Weak Point** - Any player with this power takes 20% more projectile damage.
 
 ### Status Effects
 **Charged** - Powers up a single use of the Rocket Jump ability.
