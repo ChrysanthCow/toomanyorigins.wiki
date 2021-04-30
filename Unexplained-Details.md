@@ -3,6 +3,8 @@
 ### Powers
 **Conductor** - Gives the Charged status effect to any player with this power upon being struck by lightning.
 
+**Sneaking Steps** - Any player with this power moves 8% slower.
+
 **Weak Point** - Any player with this power takes 20% more projectile damage.
 
 ### Status Effects
