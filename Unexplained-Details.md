@@ -3,7 +3,7 @@
 ### Powers
 **Conductor** - Gives the Charged status effect to any player with this power upon being struck by lightning.
 
-**Draconic Breath (Fireball)** - The Fireball does 5 (2.5 hearts) of damage upon a single hit even to those with armor and protection enchants. Maximum radius is a 3x3 area.
+**Draconic Breath (Fireball)** - The Fireball does 5 (2.5 hearts) of damage upon a single hit bypassing armor and protection enchantments. Maximum radius is a 3x3 area.
 
 **Sneaking Steps** - Any player with this power moves 8% slower.
 
